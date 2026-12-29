@@ -1,6 +1,6 @@
 # mountainbridge.github.io
 
-Portfolio site of **Nidhi Verma**, Senior Full Stack Engineer · AI evaluation & reliability.
+Portfolio site of **Nidhi Verma**, AI Solutions Engineer · Claude agents, MCP & AI-driven test automation.
 
 **Live:** https://mountainbridge.github.io
 
